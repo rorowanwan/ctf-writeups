@@ -1,8 +1,8 @@
 # Cyber Heroes Nakhon Chiangrai CTF 2026
 
-**Date:** 2026  
-**Place:** 4th (high school division)  
-**Team:** Capture The John by Kh1nkawu  
+**Date:** September 2026
+**Place:** 4th (high school division)
+**Team:** Capture The John by Kh1nkawu
 **Writeup score:** No points deducted
 
 A collection of seven completed challenge writeups adapted from the competition submissions. The original challenge artifacts are not included.
